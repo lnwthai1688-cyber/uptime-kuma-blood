@@ -1,0 +1,4 @@
+namespace uptime_kuma_blood
+pub fn status(code: u64) -> str { if code == 200 { "up" } else { "down" } }
+pub fn main() needs { std.sys.Stdio } fails { std.sys.IoError } { std.sys.Stdio.write_out("example.com: ${status(200)}\n")? }
+test "check" { assert status(200) == "up" }

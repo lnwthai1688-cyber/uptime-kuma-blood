@@ -1,0 +1,5 @@
+Package {
+    name: "uptime_kuma_blood"
+    version: "0.1.0"
+    entry: "uptime_kuma_blood.main"
+}
